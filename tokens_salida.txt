@@ -1,0 +1,13 @@
+| Token           | Lexema     |
+|-----------------|------------|
+| KW_SI           | si         |
+| IDENTIFICADOR   | contador   |
+| ERROR_LEXICO    | es_mayor   |
+| KW_IMPRIMIR     | imprimir   |
+| KW_FIN          | fin        |
+| ERROR_LEXICO    | ,          |
+| IDENTIFICADOR   | que        |
+| IDENTIFICADOR   | te         |
+| IDENTIFICADOR   | vaya       |
+| IDENTIFICADOR   | bien       |
+|-----------------|------------|
